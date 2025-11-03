@@ -1,0 +1,27 @@
+[
+  {
+    "id": 2,
+    "paciente_id": 4,
+    "nombre_paciente": "Juan Carlos Reyes",
+    "telefono": "5456826556",
+    "email": null,
+    "fecha": "2025-11-04",
+    "hora": "16:00",
+    "duracion_minutos": 30,
+    "motivo": "Revision general",
+    "descripcion_detallada": "",
+    "estado": "confirmada",
+    "fecha_creacion": "2025-11-02T15:10:10.690960",
+    "fecha_modificacion": "2025-11-02T15:10:10.690964",
+    "recordatorio_enviado": false,
+    "notas": "",
+    "historial_cambios": [
+      {
+        "fecha": "2025-11-02T15:10:10.690966",
+        "accion": "creacion",
+        "usuario": "sistema_voz",
+        "detalles": "Cita creada mediante chat de voz"
+      }
+    ]
+  }
+]

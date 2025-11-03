@@ -1,0 +1,115 @@
+{
+  "clinica": {
+    "nombre": "Clínica Dental Sonrisa Perfecta",
+    "direccion": "Av. Reforma 456, Col. Juárez",
+    "telefono": "5555555555",
+    "email": "contacto@clinicadental.com",
+    "sitio_web": "www.clinicadental.com"
+  },
+  "horario_atencion": {
+    "lunes": {
+      "activo": true,
+      "inicio": "08:00",
+      "fin": "18:00",
+      "bloques_almuerzo": [
+        {"inicio": "13:00", "fin": "14:00"}
+      ]
+    },
+    "martes": {
+      "activo": true,
+      "inicio": "08:00",
+      "fin": "18:00",
+      "bloques_almuerzo": [
+        {"inicio": "13:00", "fin": "14:00"}
+      ]
+    },
+    "miercoles": {
+      "activo": true,
+      "inicio": "08:00",
+      "fin": "18:00",
+      "bloques_almuerzo": [
+        {"inicio": "13:00", "fin": "14:00"}
+      ]
+    },
+    "jueves": {
+      "activo": true,
+      "inicio": "08:00",
+      "fin": "18:00",
+      "bloques_almuerzo": [
+        {"inicio": "13:00", "fin": "14:00"}
+      ]
+    },
+    "viernes": {
+      "activo": true,
+      "inicio": "08:00",
+      "fin": "18:00",
+      "bloques_almuerzo": [
+        {"inicio": "13:00", "fin": "14:00"}
+      ]
+    },
+    "sabado": {
+      "activo": true,
+      "inicio": "09:00",
+      "fin": "14:00",
+      "bloques_almuerzo": []
+    },
+    "domingo": {
+      "activo": false,
+      "inicio": null,
+      "fin": null,
+      "bloques_almuerzo": []
+    }
+  },
+  "duraciones_cita": {
+    "limpieza_dental": 30,
+    "revision_general": 30,
+    "dolor_emergencia": 30,
+    "extraccion_dental": 60,
+    "tratamiento_conducto": 90,
+    "ortodoncia": 60,
+    "blanqueamiento": 60,
+    "implante": 120,
+    "corona_puente": 90,
+    "consulta_primera_vez": 45,
+    "seguimiento": 20,
+    "otro": 30
+  },
+  "motivos_consulta": [
+    "Limpieza dental",
+    "Revisión general",
+    "Dolor o emergencia",
+    "Extracción dental",
+    "Tratamiento de conducto",
+    "Ortodoncia (brackets)",
+    "Blanqueamiento dental",
+    "Implante dental",
+    "Corona o puente",
+    "Consulta de primera vez",
+    "Seguimiento",
+    "Otro"
+  ],
+  "recordatorios": {
+    "activos": true,
+    "dias_anticipacion": 1,
+    "hora_envio": "18:00"
+  },
+  "sistema": {
+    "idioma": "es",
+    "zona_horaria": "America/Mexico_City",
+    "formato_fecha": "DD/MM/YYYY",
+    "formato_hora": "24h"
+  },
+  "ia": {
+    "modelo": "gpt-3.5-turbo",
+    "temperatura": 0.7,
+    "max_tokens": 500,
+    "voz_asistente": "nova",
+    "idioma_voz": "es"
+  },
+  "backups": {
+    "automatico": true,
+    "frecuencia": "diario",
+    "hora": "23:00",
+    "mantener_dias": 30
+  }
+}

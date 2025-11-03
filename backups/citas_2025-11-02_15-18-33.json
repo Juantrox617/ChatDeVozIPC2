@@ -1,0 +1,52 @@
+[
+  {
+    "id": 2,
+    "paciente_id": 4,
+    "nombre_paciente": "Juan Carlos Reyes",
+    "telefono": "5456826556",
+    "email": null,
+    "fecha": "2025-11-04",
+    "hora": "16:00",
+    "duracion_minutos": 30,
+    "motivo": "Revision general",
+    "descripcion_detallada": "",
+    "estado": "confirmada",
+    "fecha_creacion": "2025-11-02T15:10:10.690960",
+    "fecha_modificacion": "2025-11-02T15:10:10.690964",
+    "recordatorio_enviado": false,
+    "notas": "",
+    "historial_cambios": [
+      {
+        "fecha": "2025-11-02T15:10:10.690966",
+        "accion": "creacion",
+        "usuario": "sistema_voz",
+        "detalles": "Cita creada mediante chat de voz"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "paciente_id": 5,
+    "nombre_paciente": "Juan Carlos Reyes",
+    "telefono": "5456826500",
+    "email": null,
+    "fecha": "2025-11-05",
+    "hora": "10:00",
+    "duracion_minutos": 30,
+    "motivo": "Revisión general",
+    "descripcion_detallada": "",
+    "estado": "confirmada",
+    "fecha_creacion": "2025-11-02T15:16:55.589682",
+    "fecha_modificacion": "2025-11-02T15:16:55.589686",
+    "recordatorio_enviado": false,
+    "notas": "",
+    "historial_cambios": [
+      {
+        "fecha": "2025-11-02T15:16:55.589688",
+        "accion": "creacion",
+        "usuario": "sistema_voz",
+        "detalles": "Cita creada mediante chat de voz"
+      }
+    ]
+  }
+]
